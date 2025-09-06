@@ -1,0 +1,3 @@
+*.meta
+Scripts/Player/PlayerInputActions.inputactions
+Scripts/Player/PlayerInputActions.cs
